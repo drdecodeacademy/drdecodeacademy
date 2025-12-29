@@ -1,0 +1,105 @@
+.director-profile { background: linear-gradient(180deg, #5A0090, #4A007A); }
+.profile-grid {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 60px;
+  max-width: 1050px;
+  margin: 0 auto;
+  align-items: start;
+}
+.profile-image { position: relative; }
+.director-photo {
+  width: 100%;
+  border-radius: 24px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.35);
+}
+.profile-badge {
+  position: absolute;
+  bottom: -18px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 14px 28px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-light));
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 14px;
+  color: white;
+  white-space: nowrap;
+  box-shadow: 0 10px 30px rgba(255,106,38,0.45);
+}
+.profile-content h2 {
+  font-family: var(--font-display);
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 800;
+  color: white;
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+}
+.profile-tagline { color: var(--accent); font-size: 18px; font-weight: 600; margin-bottom: 28px; }
+.profile-content > p { color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.8; margin-bottom: 16px; }
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 32px;
+}
+.achievement-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 22px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 16px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+.achievement-card:hover { background: rgba(255,255,255,0.12); transform: translateY(-6px); }
+.achievement-icon { font-size: 28px; margin-bottom: 8px; }
+.achievement-value { font-family: var(--font-display); font-size: 30px; font-weight: 800; color: var(--accent); }
+.achievement-label { font-size: 13px; color: rgba(255,255,255,0.75); }
+
+.philosophy-section { background: linear-gradient(180deg, #4A007A, #5A0090); }
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+.philosophy-card { position: relative; text-align: left; padding: 32px; }
+.philosophy-num {
+  font-family: var(--font-display);
+  font-size: 64px;
+  font-weight: 800;
+  color: rgba(255,106,38,0.12);
+  position: absolute;
+  top: -10px; right: 20px;
+}
+.philosophy-card h3 { font-family: var(--font-display); font-size: 19px; font-weight: 600; color: white; margin-bottom: 12px; }
+.philosophy-card p { color: rgba(255,255,255,0.8); font-size: 15px; line-height: 1.65; }
+
+.director-quote {
+  padding: 80px 6%;
+  background: linear-gradient(135deg, #5A0090, #7B0099);
+  text-align: center;
+}
+.quote-content { max-width: 750px; margin: 0 auto; }
+.quote-mark { font-family: var(--font-display); font-size: 120px; color: rgba(255,106,38,0.15); line-height: 0.5; }
+.director-quote blockquote { font-size: clamp(20px, 3vw, 28px); color: white; font-style: italic; line-height: 1.65; margin-bottom: 24px; }
+.quote-author { color: rgba(255,255,255,0.75); font-size: 15px; }
+
+.cta-section {
+  padding: 80px 6%;
+  background: linear-gradient(135deg, #7B0099, var(--accent));
+  text-align: center;
+}
+.cta-content h2 { font-family: var(--font-display); font-size: clamp(28px, 5vw, 48px); font-weight: 800; color: white; margin-bottom: 14px; }
+.cta-content p { font-size: 18px; color: rgba(255,255,255,0.9); margin-bottom: 28px; }
+
+@media (max-width: 1024px) {
+  .profile-grid { grid-template-columns: 1fr; gap: 50px; }
+  .profile-image { max-width: 320px; margin: 0 auto; }
+  .philosophy-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) { .achievements-grid { grid-template-columns: 1fr; } }

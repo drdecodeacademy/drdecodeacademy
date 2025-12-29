@@ -1,0 +1,50 @@
+.course-hero {
+  min-height: 55vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 130px 6% 70px;
+  background: linear-gradient(135deg, var(--course-color), var(--gradient-end));
+  text-align: center;
+}
+.course-hero-content { max-width: 650px; }
+.back-link { display: inline-block; color: rgba(255,255,255,0.8); font-size: 14px; margin-bottom: 20px; }
+.back-link:hover { color: white; }
+.course-badge {
+  display: inline-block;
+  padding: 8px 20px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+.course-hero h1 { font-family: var(--font-display); font-size: clamp(50px, 9vw, 90px); font-weight: 900; color: white; margin-bottom: 12px; }
+.course-hero p { font-size: 16px; color: rgba(255,255,255,0.9); margin-bottom: 24px; }
+.course-hero-buttons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.course-content { background: var(--primary-dark); }
+.course-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.course-info h2 { font-family: var(--font-display); font-size: 28px; font-weight: 700; color: white; margin-bottom: 16px; }
+.course-info > p { color: rgba(255,255,255,0.8); font-size: 15px; line-height: 1.7; margin-bottom: 24px; }
+.course-info h3 { font-size: 16px; font-weight: 600; color: white; margin-bottom: 14px; }
+.subjects-list { display: flex; flex-wrap: wrap; gap: 10px; }
+.subject-tag { padding: 9px 18px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); border-radius: 25px; color: white; font-size: 13px; }
+.course-features { padding: 28px; }
+.course-features h3 { font-family: var(--font-display); font-size: 18px; font-weight: 600; color: white; margin-bottom: 20px; }
+.course-features ul { list-style: none; }
+.course-features li { padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.1); color: rgba(255,255,255,0.8); font-size: 14px; }
+.course-features li:last-child { border-bottom: none; }
+@media (max-width: 1024px) { .course-grid { grid-template-columns: 1fr; } }
+@media (max-width: 768px) {
+  .course-hero { padding: 120px 5% 60px; }
+  .course-hero h1 { font-size: 56px; }
+  .course-hero-buttons { flex-direction: column; }
+}

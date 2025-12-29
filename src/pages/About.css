@@ -1,0 +1,124 @@
+.page-hero {
+  min-height: 55vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 6% 60px;
+  background: linear-gradient(135deg, #3D0066 0%, #5A0090 30%, #7B0099 60%, #C0007F 100%);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.page-hero::before {
+  content: '';
+  position: absolute;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(255,106,38,0.25) 0%, transparent 70%);
+  top: -150px; right: -100px;
+  border-radius: 50%;
+  animation: float 10s ease-in-out infinite;
+}
+.page-hero::after {
+  content: '';
+  position: absolute;
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, rgba(192,0,127,0.3) 0%, transparent 70%);
+  bottom: -100px; left: -100px;
+  border-radius: 50%;
+  animation: float 8s ease-in-out infinite reverse;
+}
+.page-hero-content { position: relative; z-index: 1; max-width: 750px; }
+.page-tag {
+  display: inline-block;
+  padding: 10px 24px;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+.page-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 6vw, 56px);
+  font-weight: 800;
+  color: white;
+  margin-bottom: 18px;
+  line-height: 1.15;
+}
+.page-hero h1 .highlight {
+  background: linear-gradient(135deg, var(--accent), var(--accent-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.page-hero p { font-size: 18px; color: rgba(255,255,255,0.9); line-height: 1.7; }
+
+.about-mission { background: linear-gradient(180deg, #5A0090, #4A007A); }
+.mission-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+  align-items: center;
+}
+.mission-content h2 {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 700;
+  color: white;
+  margin-bottom: 24px;
+}
+.mission-content p { color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.8; margin-bottom: 16px; }
+.mission-content .btn { margin-top: 16px; }
+.mission-cards { display: flex; flex-direction: column; gap: 20px; }
+.mission-card { text-align: left; padding: 28px; }
+.mission-icon { font-size: 40px; margin-bottom: 16px; display: block; }
+.mission-card h3 { font-family: var(--font-display); font-size: 20px; font-weight: 600; color: white; margin-bottom: 10px; }
+.mission-card p { color: rgba(255,255,255,0.8); font-size: 14px; line-height: 1.6; }
+
+.values-section { background: linear-gradient(180deg, #4A007A, #5A0090); }
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.value-card { text-align: center; padding: 32px 24px; }
+.value-icon {
+  width: 60px; height: 60px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-light));
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px;
+  font-size: 24px;
+}
+.value-card h3 { font-family: var(--font-display); font-size: 17px; font-weight: 600; color: white; margin-bottom: 10px; }
+.value-card p { color: rgba(255,255,255,0.75); font-size: 14px; line-height: 1.5; }
+
+.cta-section {
+  padding: 80px 6%;
+  background: linear-gradient(135deg, #7B0099, var(--accent));
+  text-align: center;
+}
+.cta-content h2 { font-family: var(--font-display); font-size: clamp(28px, 5vw, 48px); font-weight: 800; color: white; margin-bottom: 14px; }
+.cta-content p { font-size: 18px; color: rgba(255,255,255,0.9); margin-bottom: 28px; }
+
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-25px); } }
+
+@media (max-width: 1024px) {
+  .mission-grid { grid-template-columns: 1fr; gap: 40px; }
+  .mission-cards { flex-direction: row; }
+  .values-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .page-hero { padding: 110px 5% 50px; min-height: auto; }
+  .mission-cards { flex-direction: column; }
+  .values-grid { grid-template-columns: 1fr; max-width: 350px; }
+}

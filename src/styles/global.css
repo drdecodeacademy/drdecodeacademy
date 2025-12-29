@@ -1,0 +1,142 @@
+/* ============================================
+   DR. DECODE ACADEMY - Vibrant Purple/Pink Theme
+   ============================================ */
+
+:root {
+  --primary: #5A0090;
+  --primary-dark: #3D0066;
+  --gradient-start: #4A007A;
+  --gradient-mid: #7B0099;
+  --gradient-end: #C0007F;
+  --accent: #FF6A26;
+  --accent-light: #FF8F5A;
+  --accent-glow: rgba(255, 106, 38, 0.4);
+  --white: #FFFFFF;
+  --off-white: #F8F9FA;
+  --text-primary: #FFFFFF;
+  --text-secondary: rgba(255, 255, 255, 0.75);
+  --text-dark: #1A1A2E;
+  --glass: rgba(255, 255, 255, 0.1);
+  --glass-strong: rgba(255, 255, 255, 0.18);
+  --glass-border: rgba(255, 255, 255, 0.15);
+  --glass-border-strong: rgba(255, 255, 255, 0.3);
+  
+  --font-display: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-pill: 100px;
+  
+  --shadow-md: 0 8px 40px rgba(90, 0, 144, 0.25);
+  --shadow-lg: 0 20px 60px rgba(90, 0, 144, 0.3);
+  --shadow-accent: 0 10px 40px rgba(255, 106, 38, 0.4);
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: var(--font-body);
+  background: linear-gradient(180deg, var(--gradient-start), var(--gradient-mid));
+  color: var(--text-primary);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+a { text-decoration: none; color: inherit; transition: all 0.3s ease; }
+button { font-family: inherit; cursor: pointer; border: none; outline: none; transition: all 0.4s ease; }
+img { max-width: 100%; display: block; }
+ul, ol { list-style: none; }
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--primary-dark); }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, var(--accent), var(--gradient-end)); border-radius: 4px; }
+::selection { background: var(--accent); color: var(--white); }
+
+.page-wrapper { min-height: 100vh; opacity: 0; animation: pageEnter 0.6s ease forwards; }
+@keyframes pageEnter { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+.section { padding: 70px 6%; position: relative; overflow: hidden; }
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 16px;
+  letter-spacing: -1px;
+}
+.section-title .highlight {
+  background: linear-gradient(135deg, var(--accent), var(--accent-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.section-subtitle { font-size: 16px; text-align: center; max-width: 600px; margin: 0 auto 30px; opacity: 0.85; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 36px;
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: var(--radius-pill);
+  transition: all 0.4s ease;
+}
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent), var(--accent-light));
+  color: var(--white);
+  box-shadow: var(--shadow-accent);
+}
+.btn-primary:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 15px 40px rgba(255, 106, 38, 0.5); }
+.btn-secondary {
+  background: var(--glass);
+  border: 2px solid var(--glass-border-strong);
+  color: var(--white);
+  backdrop-filter: blur(20px);
+}
+.btn-secondary:hover { background: var(--glass-strong); border-color: var(--white); transform: translateY(-2px); }
+.btn-white { background: var(--white); color: var(--primary); box-shadow: var(--shadow-md); }
+.btn-white:hover { transform: translateY(-3px) scale(1.02); box-shadow: var(--shadow-lg); }
+
+.glass-card {
+  background: var(--glass);
+  backdrop-filter: blur(30px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  transition: all 0.5s ease;
+}
+.glass-card:hover { transform: translateY(-8px); background: var(--glass-strong); border-color: var(--glass-border-strong); box-shadow: var(--shadow-lg); }
+.white-card { background: var(--white); border-radius: var(--radius-lg); padding: 32px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); transition: all 0.5s ease; }
+.white-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-20px); } }
+@keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.05); opacity: 0.8; } }
+@keyframes gradientMove { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+
+.whatsapp-float { position: fixed; bottom: 25px; right: 25px; z-index: 999; }
+.whatsapp-btn {
+  width: 60px; height: 60px;
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5);
+  transition: all 0.4s ease;
+  position: relative;
+}
+.whatsapp-btn::before {
+  content: ''; position: absolute; inset: -4px; border-radius: 50%;
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  opacity: 0.4; animation: pulse 2s ease-in-out infinite; z-index: -1;
+}
+.whatsapp-btn:hover { transform: scale(1.1) translateY(-5px); box-shadow: 0 12px 35px rgba(37, 211, 102, 0.6); }
+.whatsapp-btn svg { width: 32px; height: 32px; fill: white; }
+
+@media (max-width: 1024px) { .section { padding: 60px 5%; } }
+@media (max-width: 768px) {
+  .section { padding: 50px 5%; }
+  .section-title { font-size: 28px; }
+  .btn { padding: 14px 28px; font-size: 14px; }
+  .glass-card, .white-card { padding: 24px; }
+}

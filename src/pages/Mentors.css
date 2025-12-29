@@ -1,0 +1,49 @@
+.mentors-section { background: linear-gradient(180deg, var(--primary-dark), var(--primary)); }
+.mentors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.mentor-card { text-align: center; position: relative; padding: 40px 24px 28px; }
+.mentor-avatar {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, var(--primary), var(--gradient-mid));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 22px;
+  color: white;
+  margin: 0 auto 16px;
+}
+.mentor-exp {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 5px 12px;
+  background: rgba(74,0,122,0.1);
+  color: var(--primary);
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: 16px;
+}
+.mentor-card h3 { font-family: var(--font-display); font-size: 18px; font-weight: 700; color: var(--text-dark); margin-bottom: 4px; }
+.mentor-role { color: var(--accent); font-size: 14px; font-weight: 600; margin-bottom: 18px; }
+.mentor-btn {
+  display: inline-block;
+  padding: 10px 24px;
+  border: 2px solid var(--accent);
+  border-radius: 50px;
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 13px;
+  transition: all 0.3s ease;
+}
+.mentor-btn:hover { background: var(--accent); color: white; }
+@media (max-width: 1024px) { .mentors-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 768px) { .mentors-grid { grid-template-columns: 1fr; max-width: 350px; } }
